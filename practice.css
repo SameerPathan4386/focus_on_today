@@ -1,0 +1,26 @@
+body{
+    font-family: 'Arial', sans-serif;
+    background-color: #313131;
+
+
+}
+.line{
+    border: 2px solid black;
+    text-align: center;
+    cursor: pointer;
+
+}
+.line#red{
+    border-color: red;
+    color: red;
+    /* width: 70%; */
+
+}
+.line#green{
+    border-color: green;
+    color: green;
+}
+.line#blue{
+    border-color: blue;
+    color: blue;
+}
